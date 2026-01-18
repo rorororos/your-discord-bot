@@ -1,0 +1,20 @@
+{
+  "name": "your-discord-bot",
+  "version": "1.0.0",
+  "description": "Bot do servidor Your",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["discord", "bot", "games", "mining"],
+  "author": "Team Your",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
